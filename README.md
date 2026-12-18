@@ -5,26 +5,17 @@
 ![Github Created At](https://img.shields.io/github/created-at/ImFenyx/F-Tools-Project?style=for-the-badge&color=purple)
 ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/ImFenyx/F-Tools-Project/total?style=for-the-badge&color=purple)
 
-## Preview:
-<table>
-  <tr>
-    <td>
-      
-<img align="left" src="https://github.com/ImFenyx/F-Tools-Project/assets/103691581/bc103a81-8242-4ff7-a7dc-f49c1a4685ea"></img>
-  </td>
-  <td>
-<img align="right" src="https://github.com/user-attachments/assets/ab670672-c935-4555-a424-a2d6b1ed4af6"></img> 
-</td>
-
-
-</tr>
-</table>
-
 > Programa feito para ferramentas úteis do dia-a-dia como manipulação de textos, cálculos, etc.
 
-### 🚀 Próximas atualizações
+> [!NOTE]
+> A F-Tools é um projeto de aprendizado feita para aprender lógica de programação em diversas áreas.
 
-O projeto ainda está em desenvolvimento e as próximas atualizações serão voltadas para as seguintes tarefas:
+## Roadmap
+
+> [!IMPORTANT]
+> O projeto F-Tools Project está sendo reescrito em C! Você está na branch de C, volte para a main caso queira a versão legacy de Python.
+
+Esse roadmap mostrará como está a situação geral do projeto e o que falta para melhorar:
 
 - [ ] Refatorar/Reformular o código
 - [ ] Ferramentas de conversão de unidades
@@ -36,35 +27,10 @@ O projeto ainda está em desenvolvimento e as próximas atualizações serão vo
 
 Antes de começar, verifique se você atendeu aos seguintes requisitos:
 
-- Python 3
-- Windows 10 ou Linux
+- C
+- Linux
 > [!note]
 > *Requisitos imprecisos por **falta de testes***
-
-## 🤝 Colaboradores
-
-Agradecemos às seguintes pessoas que contribuíram para este projeto:
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="#" title="defina o título do link">
-        <img src="https://avatars.githubusercontent.com/u/103691581?v=4" width="100px;" alt="Foto do ImFenyx no GitHub"/><br>
-        <sub>
-          <b>ImFenyx (Iago Anjos)</b>
-        </sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="#" title="">
-        <img src="https://avatars.githubusercontent.com/u/71525241?v=4" width="100px;" alt="Foto de XvierDev no GitHub"><br>
-        <sub>
-          <b>Xvierdev (Wesley Xavier)</b>
-        </sub>
-      </a>
-    </td>
-  </tr>
-</table>
 
 ## 😄 Seja um dos contribuidores
 
